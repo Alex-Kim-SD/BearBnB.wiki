@@ -12,7 +12,7 @@ This project was built using the following technologies:
 - [Redux](https://redux.js.org/) - A Predictable State Container for JS Apps.
 - [VSCode](https://code.visualstudio.com/) - A source code editor developed by Microsoft.
 - [Postman](https://www.postman.com/) - An API testing tool that makes it easy to set up automated tests.
-- Additional technologies: Node.js, Express.js, PostGres, Render.
+- Additional technologies: Node.js, Express.js, PostGres, Render SQlite3.
 
 ## Getting Started
 
