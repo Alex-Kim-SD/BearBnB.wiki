@@ -1,5 +1,5 @@
 ![DatabaseSchema](https://github.com/Alex-Kim-SD/BearBnB/assets/121044844/fc78f78f-ac4c-44ea-b620-c3858ca05033)
-Table users
+### Table users
 *   id integer [primary key]
 *   firstName varchar
 *   lastName varchar
@@ -9,7 +9,7 @@ Table users
 *   updated_at timestamp
 
 
-Table spots 
+### Table spots 
 *   id integer [primary key]
 *   ownerId integer
 *   address varchar
@@ -27,14 +27,14 @@ Table spots
 *   avgRating float
 
 
-Table spot_images
+### Table spot_images
 *   id integer [primary key]
 *   spotId integer
 *   url varchar
 *   preview boolean
 
 
-Table reviews
+### Table reviews
 *   id integer [primary key]
 *   userId integer
 *   spotId integer
@@ -44,13 +44,13 @@ Table reviews
 *   updatedAt timestamp
 
 
-Table review_images
+### Table review_images
 *   id integer [primary key]
 *   reviewId integer
 *   url varchar
 
 
-Table bookings 
+### Table bookings 
 *   id integer [primary key]
 *   userId integer
 *   spotId integer
@@ -59,7 +59,7 @@ Table bookings
 *   createdAt timestamp
 *   updatedAt timestamp
 
-
+### Foreign_Keys
 * Ref: spots.ownerId > users.id
 * Ref: spot_images.spotId > spots.id
 * Ref: reviews.userId > users.id
