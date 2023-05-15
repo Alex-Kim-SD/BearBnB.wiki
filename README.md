@@ -5,9 +5,7 @@ Sure, here is an example of what your `README.md` file could look like:
 
 ## Introduction
 
-This project is a full-stack application that demonstrates CRUD (Create, Read, Update, Destroy) functionality for two features Spots and Reviews, similar to that of AirBnB. 
-Users can manage (create, read, update, and delete) their listings (referred to as "spots"), and reviews for those spots. 
-The purpose of this project is to provide a simplified version of AirBnB's main features while showcasing the use of various technologies and techniques in a modern web application development context.
+This project is a full-stack application that demonstrates CRUD (Create, Read, Update, Destroy) functionality for two features Spots and Reviews, similar to that of AirBnB. Users can manage (create, read, update, and delete) their listings (referred to as "spots"), and reviews for those spots. The purpose of this project is to provide a simplified version of AirBnB's main features while showcasing the use of various technologies and techniques in a modern web application development context.
 
 ## Technologies
 
