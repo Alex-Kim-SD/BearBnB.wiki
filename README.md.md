@@ -1,4 +1,3 @@
-
 # AirBnB CRUD Application
 
 ## Introduction
