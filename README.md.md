@@ -1,6 +1,4 @@
-Sure, here is an example of what your `README.md` file could look like:
 
-```markdown
 # AirBnB CRUD Application
 
 ## Introduction
